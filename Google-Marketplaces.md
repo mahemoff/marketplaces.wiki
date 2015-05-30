@@ -1,6 +1,6 @@
 ### For consumers
 
-* [Play](https://play.google.com/)
+* [Google Play](https://play.google.com/)
 * [Chrome Web Store](https://chrome.google.com/webstore/category/apps) Formerly extensions gallery
 * [Android TV](https://www.android.com/intl/en_us/tv/) (the apps available on TV and their install state are essentially independent of Play)
 * [Glassware](https://glass.google.com/u/0/glassware)
@@ -18,3 +18,5 @@
 * [Google Code](https://code.google.com/) (shutting down in 2016)
 * [Google Cloud Technology and Service Partners](https://cloud.google.com/partners/)
 * [Chrome Experiments](https://www.chromeexperiments.com/)
+* [Go Packages](https://golang.org/pkg/)
+* [Dart Packages](https://pub.dartlang.org/packages)
